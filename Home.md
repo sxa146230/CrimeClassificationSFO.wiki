@@ -4,9 +4,9 @@ Welcome to the CrimeClassificationSFO wiki!
 * Cleaning up of data
 * Remove unwanted categories
 * Forming features
-** DateTime to day, month, year, Hour (Ignore minutes)
-** Normalize address - remove actual address
-** normalize latitude and longitude to 0.5 miles radius
+..* DateTime to day, month, year, Hour (Ignore minutes)
+..* Normalize address - remove actual address
+..* normalize latitude and longitude to 0.5 miles radius
 
 #Features after cleaning up data
 1. Year
